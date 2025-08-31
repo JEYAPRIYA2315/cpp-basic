@@ -1,0 +1,145 @@
+ARRAY PROGRAMS
+1.MINIMUM AND MAXIMUM:
+#include<iostream>
+using namespace std;
+int main()
+{
+    int n;
+    cin>>n;
+    int arr[n];
+    for(int i=0;i<n;i++)
+    {
+        cin>>arr[i];
+    }
+    int max=arr[0];
+    int min=arr[0];
+    for(int i=1;i<n;i++)
+    {
+        if(arr[i]>max)
+        max=arr[i];
+        if(arr[i]<min)
+        min=arr[i];
+    }
+    cout<<max<<endl;
+    cout<<min;
+}
+2.REVERSE AN ARRAY:
+
+#include<iostream>
+using namespace std;
+int main()
+{
+    int n;
+    cin>>n;
+    int arr[n];
+    for(int i=0;i<n;i++)
+    {
+        cin>>arr[i];
+    }
+    for(int i=n-1;i>=0;i--)
+    {
+        cout<<arr[i];
+    }
+}
+3.EVEN OR ODD:
+#include<iostream>
+using namespace std;
+int main()
+{
+    int n;
+    cin>>n;
+    int arr[n];
+    for(int i=0;i<n;i++)
+    {
+        cin>>arr[i];
+        if(arr[i]%2==0)
+        cout<<"Even";
+        else
+        cout<<"odd";
+    }
+    
+}
+4.COPY ONE ARRAY TO ANOTHER;
+#include<iostream>
+using namespace std;
+int main()
+{
+    int n;
+    cin>>n;
+    int arr1[n],arr2[n];
+    for(int i=0;i<n;i++)
+    {
+        cin>>arr1[i];
+    }
+        for(int i=0;i<n;i++){
+            arr2[i]=arr1[i];
+        }
+        for(int i=0;i<n;i++)
+        {
+            cout<<arr2[i];
+        }
+}
+5.LINEAR SEARCH:
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    int n, key = 4;
+    cin >> n;
+    int arr[n];
+
+    for (int i = 0; i < n; i++)
+    {
+        cin >> arr[i];
+    }
+
+    bool found = false;
+
+    for (int i = 0; i < n; i++)
+    {
+        if (arr[i] == key)
+        {
+            cout << "Found: " << arr[i] << endl;
+            found = true;
+            break;
+        }
+    }
+
+    if (!found)
+    {
+        cout << "Not found" << endl;
+    }
+
+    return 0;
+}
+6.ASCENDING ORDER USING BUBBLE SORT:
+#include<iostream>
+using namespace std;
+int main()
+{
+    int n,c;
+    cin>>n;
+    int arr[n];
+    for(int i=0;i<n;i++)
+    {
+        cin>>arr[i];
+    }
+    for(int i=0;i<n-1;i++)
+    {
+        for(int j=0;j<n-1-i;j++)
+        {
+            if(arr[j]>arr[j+1])
+            {
+            int c =arr[j];
+            arr[j]=arr[j+1];
+            arr[j+1]= c;
+        }
+    }
+    }
+    for(int i=0;i<n;i++)
+    {
+    cout<<arr[i];
+    }
+}
+
